@@ -14,7 +14,7 @@
 .member-photo-vinay { --portrait-position: center; --portrait-scale: 1; --portrait-hover-scale: 1.045; --portrait-origin: center; --portrait-shift: 0%; mix-blend-mode: multiply; }
 .member-photo-karthik { --portrait-position: center top; --portrait-scale: 1.16; --portrait-hover-scale: 1.2; --portrait-shift: -6%; --portrait-origin: center top; }
 .member-photo-anirudh { --portrait-position: center 54%; --portrait-scale: 1.3; --portrait-hover-scale: 1.34; --portrait-shift: -11%; --portrait-origin: center top; }
-.member-photo-jashruth { --portrait-position: 47% 20%; }
+.member-photo-jashruth { --portrait-position: center bottom; --portrait-scale: 1.8; --portrait-hover-scale: 1.85; --portrait-origin: center bottom; --portrait-shift: -3%; }
 .member-photo-swetlana { --portrait-position: center 45%; --portrait-scale: 1.18; --portrait-hover-scale: 1.23; --portrait-origin: 50% 42%; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   :is(.member-portrait, .legacy-portrait):hover img { transform: scale(var(--portrait-hover-scale, 1.045)) translateX(var(--portrait-shift, 0%)); }
@@ -49,7 +49,7 @@
 .member-photo-arunima { --team-position: 50.00% 32.63%; --team-scale: 1; --team-x: 0.00%; --team-y: 0.00%; }
 .member-photo-sathish { --team-position: 38.07% 0.00%; --team-scale: 1; --team-x: 0.00%; --team-y: 0.00%; }
 .member-photo-jyosshika { --team-position: 100.00% 89.44%; --team-scale: 1.05; --team-x: -2.50%; --team-y: 0.00%; }
-.member-photo-jashruth { --team-position: 64.94% 0.00%; --team-scale: 1.05; --team-x: 0.00%; --team-y: -5.00%; }
+.member-photo-jashruth { --team-position: center bottom; --team-scale: 1.7; --team-x: -5%; --team-y: -52%; }
 .member-photo-krithika { --team-position: 50.00% 0.00%; --team-scale: 1; --team-x: 0.00%; --team-y: 0.00%; }
 .member-photo-archana { --team-position: 50.00% 35.50%; --team-scale: 1; --team-x: 0.00%; --team-y: 0.00%; }
 .member-photo-kavya { --team-position: 50.00% 100.00%; --team-scale: 1.1; --team-x: -1.10%; --team-y: -7.70%; }
