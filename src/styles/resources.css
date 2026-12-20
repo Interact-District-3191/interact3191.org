@@ -30,8 +30,8 @@
 
 
 
-.resources-section-title { margin: 0 0 20px; font-family: var(--font-display); font-size: 1.45rem; font-weight: 600; letter-spacing: -0.025em; }
-.resources-profiles { padding: 0 0 44px; }
+.resources-section-title, .profile-section-title { margin: 0 0 20px; font-family: var(--font-display); font-size: 1.45rem; font-weight: 600; letter-spacing: -0.025em; }
+.home-profiles { padding: 44px 0; }
 
 
 
@@ -58,7 +58,7 @@
 @media (hover: hover) and (prefers-reduced-motion: no-preference) { .profile-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px #17458f14; } }
 @media (max-width: 1199px) { .profile-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; width: 100%; } }
 @media (max-width: 560px) { .profile-grid { grid-template-columns: minmax(0, 314.5px); justify-content: center; width: 100%; } .profile-dialog-heading, .profile-dialog-body { padding: 20px; } }
-.resources-page .profile-view-label:focus-visible { outline-color: var(--profile-accent); }
+.profile-view-label:focus-visible { outline-color: var(--profile-accent); }
 
 /* Keep interaction colors aligned with the existing four-color card sequence. */
 .resources-page .resource-guide:nth-child(4n + 1) { --resource-accent: var(--color-royal); --resource-on-accent: #fff; }
@@ -106,7 +106,7 @@
 .profile-dialog .profile-close:hover { background: var(--profile-accent); color: var(--profile-on-accent, #fff); }
 .profile-dialog .profile-dialog-heading { border-bottom-color: color-mix(in srgb, var(--profile-accent) 35%, white); }
 .profile-dialog .profile-photo-library { border-color: color-mix(in srgb, var(--profile-accent) 35%, white); }
-.resources-page .profile-dialog :is(a, button):focus-visible { outline-color: var(--profile-accent); }
+.profile-dialog :is(a, button):focus-visible { outline-color: var(--profile-accent); }
 .profile-dialog .btn:enabled:hover, .profile-dialog a.btn:hover { background: var(--profile-accent); border-color: var(--profile-accent); color: var(--profile-on-accent, #fff); }
 .resources-page .resource-guide-meta { flex-wrap: wrap; row-gap: 4px; }
 

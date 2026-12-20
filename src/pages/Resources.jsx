@@ -1,5 +1,4 @@
 import PageHeader from '../components/PageHeader.jsx'
-import ProfileLibrary from '../components/ProfileLibrary.jsx'
 import '../styles/resources.css'
 
 // District documents and shared Interact handbooks.
@@ -97,12 +96,7 @@ export default function Resources() {
           </div>
         </div>
       </section>
-      <section className="resources-profiles" aria-labelledby="district-profiles-title">
-        <div className="container">
-          <h2 id="district-profiles-title" className="resources-section-title">District Leadership Profiles</h2>
-          <ProfileLibrary />
-        </div>
-      </section>
+
 
     </div>
   )
