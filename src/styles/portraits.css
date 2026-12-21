@@ -27,7 +27,7 @@
 .member-photo-anirudh { --team-position: 50.00% 59.98%; --team-scale: 1.22; --team-x: -11.00%; --team-y: 0.00%; }
 .member-photo-swetlana { --team-position: 50.00% 48.70%; --team-scale: 1.1; --team-x: -1.10%; --team-y: 0.00%; }
 .member-photo-harshavardhan { --team-position: 50.00% 0.00%; --team-scale: 1; --team-x: 0.00%; --team-y: 0.00%; }
-.member-photo-bhavik { --team-position: 50.00% 7.50%; --team-scale: 1; --team-x: 0.00%; --team-y: 0.00%; }
+.member-photo-bhavik { --team-position: center center; --team-scale: 1; --team-x: 0%; --team-y: 0%; }
 .member-photo-sadhana { --team-position: 50.00% 7.50%; --team-scale: 1; --team-x: 0.00%; --team-y: 0.00%; }
 .member-photo-rakshith { --team-position: 0.00% 0.00%; --team-scale: 1; --team-x: 0.00%; --team-y: 0.00%; }
 .member-photo-fahad { --team-position: 36.12% 0.00%; --team-scale: 1.18; --team-x: 0.00%; --team-y: -18.00%; }
@@ -42,15 +42,15 @@
 .member-photo-akanksha { --team-position: 50.00% 100.00%; --team-scale: 1.5; --team-x: 12.00%; --team-y: -27.59%; }
 .member-photo-tanmay { --team-position: 0.00% 100.00%; --team-scale: 1.1; --team-x: 1.10%; --team-y: -3.39%; }
 .member-photo-arjun { --team-position: 50.00% 62.29%; --team-scale: 1.12; --team-x: -4.48%; --team-y: 0.00%; }
-.member-photo-mridhul { --team-position: 50.00% 93.27%; --team-scale: 1.4; --team-x: -1.40%; --team-y: 0.00%; }
+.member-photo-mridhul { --team-position: 50% 93.27%; --team-scale: 1.72; --team-x: -2%; --team-y: -6%; }
 .member-photo-radhika { --team-position: 50.00% 18.32%; --team-scale: 1; --team-x: 0.00%; --team-y: 0.00%; }
-.member-photo-hadi { --team-position: 50.00% 28.29%; --team-scale: 1.05; --team-x: 1.05%; --team-y: 0.00%; }
+.member-photo-hadi { --team-position: 50% 28.29%; --team-scale: 1.28; --team-x: 1%; --team-y: -4%; }
 .member-photo-kanishaa { --team-position: 50.00% 51.50%; --team-scale: 1; --team-x: 0.00%; --team-y: 0.00%; }
 .member-photo-arunima { --team-position: 50.00% 32.63%; --team-scale: 1; --team-x: 0.00%; --team-y: 0.00%; }
 .member-photo-sathish { --team-position: 38.07% 0.00%; --team-scale: 1; --team-x: 0.00%; --team-y: 0.00%; }
 .member-photo-jyosshika { --team-position: 100.00% 89.44%; --team-scale: 1.05; --team-x: -2.50%; --team-y: 0.00%; }
-.member-photo-jashruth { --team-position: center bottom; --team-scale: 1.7; --team-x: -5%; --team-y: -52%; }
+.member-photo-jashruth { --team-position: center bottom; --team-scale: 2.0; --team-x: -6%; --team-y: -62%; }
 .member-photo-krithika { --team-position: 50.00% 0.00%; --team-scale: 1; --team-x: 0.00%; --team-y: 0.00%; }
 .member-photo-archana { --team-position: 50.00% 35.50%; --team-scale: 1; --team-x: 0.00%; --team-y: 0.00%; }
-.member-photo-kavya { --team-position: 50.00% 100.00%; --team-scale: 1.1; --team-x: -1.10%; --team-y: -7.70%; }
+.member-photo-kavya { --team-position: center bottom; --team-scale: 1.55; --team-x: 2%; --team-y: -10%; }
 
