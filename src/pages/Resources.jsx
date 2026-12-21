@@ -1,4 +1,5 @@
 import PageHeader from '../components/PageHeader.jsx'
+import ProfileLibrary from '../components/ProfileLibrary.jsx'
 import '../styles/resources.css'
 
 // District documents and shared Interact handbooks.
@@ -8,7 +9,7 @@ const resources = [
     type: 'PDF',
     pages: 5,
     audience: 'For Rotary sponsor clubs and advisors',
-    overview: 'Start an Interact club with guidance on sponsorship, membership, and chartering.',
+    overview: 'Learn how to start an Interact club, recruit members, and complete the chartering process.',
     file: 'resources/charter-an-interact-club.pdf',
   },
   {
@@ -16,7 +17,7 @@ const resources = [
     type: 'PDF',
     pages: 7,
     audience: 'For Interactors and advisors',
-    overview: 'Plan your installation ceremony with agendas, checklists, and district guidance.',
+    overview: 'Plan an installation ceremony using suggested agendas, checklists, and district guidance.',
     file: 'resources/installation-guidelines.pdf',
   },
   {
@@ -24,14 +25,14 @@ const resources = [
     type: 'PDF',
     pages: 6,
     audience: 'For Interactors and faculty coordinators',
-    overview: 'Prepare monthly activity reports using the required formats, photos, and submission timelines.',
+    overview: 'Prepare and submit monthly activity reports using the required formats, photographs, and timelines.',
     file: 'resources/monthly-reporting-guidelines.pdf',
   },
   {
     name: 'How to Update Interact Club Information',
     type: 'PDF',
     audience: 'For Interactors and advisors',
-    overview: 'A guide to updating your Interact club information.',
+    overview: 'Learn how to keep your Interact club information up to date.',
     source: 'Rotary International',
     driveId: '1jMDO4T1FAi2PwyDShY6SeV1C5ArsPpyx',
   },
@@ -39,7 +40,7 @@ const resources = [
     name: 'Interact Handbook - A Guide for Interactors',
     type: 'PDF',
     audience: 'For Interactors',
-    overview: 'A practical guide to participating in and leading an Interact club.',
+    overview: 'Learn how to participate in club activities, take on leadership roles, and serve your community.',
     source: 'Rotary International',
     driveId: '1N77yMrDVdTUDXxj9duL7yk9QLIBS7NLz',
   },
@@ -96,8 +97,12 @@ export default function Resources() {
           </div>
         </div>
       </section>
-
-
+      <section className="resources-profiles" aria-labelledby="district-profiles-title">
+        <div className="container">
+          <h2 id="district-profiles-title" className="profile-section-title">District Leadership Profiles</h2>
+          <ProfileLibrary />
+        </div>
+      </section>
     </div>
   )
 }

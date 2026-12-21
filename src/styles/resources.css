@@ -115,3 +115,17 @@
 .profile-card:hover .profile-view-label, .profile-card:focus-within .profile-view-label { opacity: 1; }
 @media (hover: none), (pointer: coarse) { .profile-view-label { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .profile-view-label { transition: none; } }
+.resources-profiles { padding: 0 0 44px; }
+.profile-grid--preview { grid-template-columns: repeat(3, minmax(0, 286px)); justify-content: center; }
+.profile-view-label { text-decoration: none; }
+@media (max-width: 560px) { .profile-grid--preview { grid-template-columns: minmax(0, 314.5px); } }
+
+/* Fit all five leadership cards in one centered desktop row. */
+@media (min-width: 1000px) {
+  .resources-profiles .profile-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    width: min(100%, 1080px);
+    gap: 16px;
+  }
+  .resources-profiles .profile-card-heading { padding: 14px 12px; }
+}

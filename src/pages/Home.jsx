@@ -117,8 +117,8 @@ export default function Home() {
       </section>
       <section className="home-profiles" aria-labelledby="district-profiles-title">
         <div className="container">
-          <h2 id="district-profiles-title" className="profile-section-title">District Leadership Profiles</h2>
-          <ProfileLibrary />
+          <h2 id="district-profiles-title" className="profile-section-title">District Leadership</h2>
+          <ProfileLibrary preview />
         </div>
       </section>
     </>
