@@ -3,10 +3,8 @@ import '../styles/team.css'
 import '../styles/portraits.css'
 
 const leaders = [
-  { name: 'Rtn. Dr. (Hon.) Anil Gupta', role: 'District Governor', club: 'Rotary Club of Bangalore IT Corridor', photo: 'images/team/anil-gupta.png', photoClass: 'member-photo-anil' },
   { name: 'PP. Rtn. Karthik V Kittu', role: 'District Youth Service Director', club: 'Rotary Club of Bangalore Southwest', photo: 'images/team/karthik-kittu.png', photoClass: 'member-photo-karthik' },
   { name: 'Rtn. Vinay Patil', role: 'District Interact Committee Chair', club: 'Rotary Club of Bangalore Southwest', photo: 'images/team/vinay-patil.png', photoClass: 'member-photo-vinay' },
-  { name: 'Rtn. Rtr. Anirudh G. Kulkarni', role: 'District Rotaract Representative', club: 'Rotaract Club of Bangalore JP Nagar', photo: 'images/team/anirudh-kulkarni.png', photoClass: 'member-photo-anirudh' },
   { name: 'Itr. Swetlana Goswami', role: 'District Interact Representative', club: 'Interact Club of Sophia High School', photo: 'images/team/swetlana-goswami-1.png', photoClass: 'member-photo-swetlana' },
 ]
 
@@ -58,7 +56,9 @@ function MemberCard({ name = 'Name to be announced', role, photo, club, photoCla
       <div className="member-details">
         <h3>{name}</h3>
         {role && <p className="member-role">{role}</p>}
-        <p className="member-affiliation">{club || 'Home club to be added'}</p>
+        <p className="member-affiliation">
+          {club || 'Home club to be added'}
+        </p>
       </div>
     </article>
   )
@@ -69,8 +69,10 @@ export default function Team() {
     <div className="team-page">
       <PageHeader title="Our Team" description="The people guiding and connecting Interact District 3191." />
       <div className="container team-sections">
-        <section className="team-section" aria-labelledby="district-leadership">
-          <div className="team-section-heading"><h2 id="district-leadership">District Leadership</h2><p>Guidance, support, and a shared vision for the year.</p></div>
+        <section className="team-section" aria-labelledby="district-interact-leadership">
+          <div className="team-section-heading">
+            <h2 id="district-interact-leadership">District Interact Leadership</h2>
+          </div>
           <div className="member-grid leadership-grid">{leaders.map(leader => <MemberCard key={leader.role} {...leader} />)}</div>
         </section>
         <section className="team-section" aria-labelledby="district-council">
