@@ -48,10 +48,22 @@
 @media (max-width: 640px) {
   .brand-guide { width: min(100%, 370px); margin: 0 auto; border: 1px solid var(--color-border); border-left: 3px solid #d91b5c; border-radius: var(--radius-sm); background: white; overflow: hidden; }
   .brand-guide-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 10px; font-size: .85rem; }
-  .brand-collections-grid { grid-template-columns: minmax(0, 370px); gap: 18px; }
-  .brand-collection-cover { min-height: 140px; padding: 24px; }
+  .brand-collections-grid {
+    grid-template-columns: minmax(0, 340px);
+    grid-auto-rows: 1fr;
+    gap: 14px;
+  }
+  .brand-collections-grid .brand-collection { flex-direction: row; }
+  .brand-collection .brand-collection-cover {
+    width: 36%;
+    height: auto;
+    min-height: 100px;
+    padding: 10px;
+  }
   .brand-dialog-heading { padding: 20px; }
-  .brand-collection-heading { padding: 20px; }
+  .brand-collection .brand-collection-heading { padding: 12px 10px; gap: 6px; align-items: center; overflow-wrap: anywhere; }
+  .brand-collection-heading h3 { font-size: 1rem; }
+  .brand-collection-toggle { font-size: 20px; line-height: 1.35; }
   .brand-collection-content { padding: 0 20px 20px; }
   .brand-logo-row { grid-template-columns: 1fr; gap: 24px; }
   .brand-logo-preview { min-height: 150px; padding: 24px; }
@@ -128,7 +140,16 @@
 .brand-resource-card .brand-resource-actions .btn { padding: 9px 18px; font-size: .85rem; transition: background-color .15s, color .15s, transform .15s; }
 .brand-resource-card .brand-resource-actions .btn:is(:hover, :active) { background: var(--brand-accent); border-color: var(--brand-accent); color: var(--brand-on-accent); box-shadow: none; }
 .brand-resource-actions .btn:active { transform: scale(.97); }
-@media (max-width: 640px) { .brand-resources-grid .brand-resource-card { padding: 18px; gap: 14px; } }
+@media (max-width: 640px) {
+  .brand-resources-grid .brand-resource-card { padding: 12px; gap: 8px; }
+  .brand-resource-card h3 { font-size: 1rem; }
+  .brand-resource-actions { gap: 10px; padding-top: 8px; }
+  .brand-resource-card .brand-resource-actions .btn {
+    flex: 1;
+    justify-content: center;
+    padding: 9px 6px;
+  }
+}
 
 /* Keep the remaining resource centered on the same card grid. */
 .brand-resources-grid--single { grid-template-columns: minmax(0, 370px); }
