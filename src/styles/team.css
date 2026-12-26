@@ -26,8 +26,17 @@
 .member-role { color: var(--color-royal); font-size: 0.8rem; font-weight: 600; line-height: 1.5; margin: 0 0 8px; }
 .member-affiliation { border-top: 1px solid var(--color-border); padding-top: 8px; margin: auto 0 0; font-size: 0.72rem; color: var(--color-ink-soft); text-wrap: pretty; }
 .member-affiliation {
+  position: relative;
   min-height: calc(9px + 2lh);
   text-wrap: balance;
+}
+.club-measure {
+  position: absolute;
+  visibility: hidden;
+  white-space: nowrap;
+  width: max-content;
+  left: 0;
+  top: 0;
 }
 .member-grid.leadership-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -52,7 +61,7 @@
 .team-page .member-photo-rakshith { --team-position: center top; }
 .team-page .member-photo-sona { --team-position: center top; }
 .team-page .member-photo-avantikaa { --team-y: -15%; --team-x: 0%; }
-.team-page .member-photo-hadi { --team-position: center top; --team-y: 0%; }
+.team-page .member-photo-hadi { --team-position: center top; --team-y: -10%; }
 .team-page .member-photo-mridhul { --team-scale: 1.55; --team-y: -2%; }
 .team-page .member-photo-krithika { --team-position: center top; }
 .team-page .member-photo-kavya { --team-scale: 1.4; --team-y: -5%; }

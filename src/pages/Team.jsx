@@ -1,3 +1,4 @@
+import { useLayoutEffect, useRef, useState } from 'react'
 import PageHeader from '../components/PageHeader.jsx'
 import '../styles/team.css'
 import '../styles/portraits.css'
@@ -41,7 +42,30 @@ const committee = [
   { name: 'Rtr. Kavya Shree S', club: 'Rotaract Club of Bangalore Highgrounds', photo: 'images/team/kavya.jpg', photoClass: 'member-photo-kavya' },
 ]
 
-function MemberCard({ name = 'Name to be announced', role, photo, club, photoClass }) {
+function ClubLabel({ prefix, location }) {
+  const label = useRef(null)
+  const [fits, setFits] = useState(true)
+
+  useLayoutEffect(() => {
+    const element = label.current
+    const measure = () => setFits(element.getBoundingClientRect().width <= element.parentElement.clientWidth)
+    const observer = new ResizeObserver(measure)
+    observer.observe(element)
+    observer.observe(element.parentElement)
+    measure()
+    return () => observer.disconnect()
+  }, [location])
+
+  return (
+    <>
+      {prefix} Club of{fits ? <br /> : ' '}{location}
+      <span ref={label} aria-hidden="true" className="club-measure">{location}</span>
+    </>
+  )
+}
+
+function MemberCard({ name = 'Name to be announced', role, photo, club, photoClass, splitClub }) {
+  const [prefix, location] = club?.split(' Club of ') ?? []
   return (
     <article className="member-card">
       <div className="member-portrait" aria-label={photo ? undefined : 'Portrait to be added'}>
@@ -57,7 +81,14 @@ function MemberCard({ name = 'Name to be announced', role, photo, club, photoCla
         <h3>{name}</h3>
         {role && <p className="member-role">{role}</p>}
         <p className="member-affiliation">
-          {club || 'Home club to be added'}
+          {splitClub || [
+            'Interact Club of DPS Bangalore South',
+            'Interact Club of DPS Electronic City',
+            'Interact Club of Bangalore Youth',
+            'Interact Club of Insight Academy',
+          ].includes(club) ? (
+            <ClubLabel prefix={prefix} location={location} />
+          ) : club || 'Home club to be added'}
         </p>
       </div>
     </article>
@@ -82,7 +113,7 @@ export default function Team() {
         <section className="team-section" aria-labelledby="district-committee">
           <div className="team-section-heading"><h2 id="district-committee">Committee</h2><p>The team bringing district initiatives and activities to life.</p></div>
           <div className="member-grid committee-grid">{committee.map(member => (
-            <MemberCard key={member.name} role="Committee Member" {...member} />
+            <MemberCard key={member.name} role="Committee Member" {...member} splitClub={member.photoClass !== 'member-photo-jashruth'} />
           ))}</div>
         </section>
       </div>
