@@ -26,7 +26,16 @@
 .resources-page .resource-guide-actions .btn:hover { background: var(--resource-accent); border-color: var(--resource-accent); color: var(--resource-on-accent); box-shadow: none; }
 .resources-page .resource-download { transition: color 150ms; }
 .resources-page .resource-download:hover { color: var(--resource-accent); }
-@media (max-width: 640px) { .resources-page .resources-list { grid-template-columns: minmax(0, 370px); gap: 18px; } .resources-page .resource-guide { padding: 18px; gap: 14px; } }
+@media (max-width: 640px) {
+  .resources-page .resources-list { grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; gap: 14px; }
+  .resources-page .resource-guide { padding: 12px; gap: 8px; }
+  .resources-page .resource-guide-meta { margin-bottom: 6px; }
+  .resources-page .resource-guide-meta .pill { padding: 4px 12px; }
+  .resources-page .resource-guide-content { min-width: 0; overflow-wrap: anywhere; }
+  .resources-page .resource-guide h3 { font-size: 1rem; }
+  .resources-page .resource-guide-actions { gap: 10px; padding-top: 8px; }
+  .resources-page .resource-guide-actions .btn { flex: 1; justify-content: center; padding: 9px 6px; }
+}
 
 
 
@@ -57,7 +66,14 @@
 .profile-actions button:disabled { opacity: .6; cursor: not-allowed; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) { .profile-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px #17458f14; } }
 @media (max-width: 1199px) { .profile-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; width: 100%; } }
-@media (max-width: 560px) { .profile-grid { grid-template-columns: minmax(0, 314.5px); justify-content: center; width: 100%; } .profile-dialog-heading, .profile-dialog-body { padding: 20px; } }
+@media (max-width: 560px) {
+  .profile-grid { grid-template-columns: minmax(0, 1fr); max-width: 300px; gap: 16px; }
+  .profile-cover { aspect-ratio: 1; }
+  .profile-cover .member-photo-swetlana { object-position: center top; transform: none; }
+  .profile-card-heading { padding: 12px 10px; overflow-wrap: anywhere; }
+  .profile-view-label { padding: 8px 10px; }
+  .profile-dialog-heading, .profile-dialog-body { padding: 20px; }
+}
 .profile-view-label:focus-visible { outline-color: var(--profile-accent); }
 
 /* Keep interaction colors aligned with the existing four-color card sequence. */
@@ -118,7 +134,7 @@
 .resources-profiles { padding: 0 0 44px; }
 .profile-grid--preview { grid-template-columns: repeat(3, minmax(0, 286px)); justify-content: center; }
 .profile-view-label { text-decoration: none; }
-@media (max-width: 560px) { .profile-grid--preview { grid-template-columns: minmax(0, 314.5px); } }
+@media (max-width: 560px) { .profile-grid--preview { grid-template-columns: minmax(0, 1fr); } }
 
 /* Fit all five leadership cards in one centered desktop row. */
 @media (min-width: 1000px) {
