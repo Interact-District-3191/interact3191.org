@@ -78,7 +78,9 @@ function MemberCard({ name = 'Name to be announced', role, photo, club, photoCla
         </>}
       </div>
       <div className="member-details">
-        <h3>{name}</h3>
+        <h3>{photoClass === 'member-photo-hadi' ? (
+          <>Itr. Hadi Mohammed <span className="mobile-initials">N S</span></>
+        ) : name}</h3>
         {role && <p className="member-role">{role}</p>}
         <p className="member-affiliation">
           {splitClub || [
@@ -88,6 +90,12 @@ function MemberCard({ name = 'Name to be announced', role, photo, club, photoCla
             'Interact Club of Insight Academy',
           ].includes(club) ? (
             <ClubLabel prefix={prefix} location={location} />
+          ) : prefix === 'Interact' && [
+            'St. Joseph’s Indian High School',
+            "St. Joseph's Indian High School",
+            'Lawrence High School ICSE',
+          ].includes(location) ? (
+            <>Interact Club of<span className="mobile-school"> {location}</span></>
           ) : club || 'Home club to be added'}
         </p>
       </div>

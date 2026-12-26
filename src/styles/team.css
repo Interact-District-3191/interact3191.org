@@ -53,8 +53,18 @@
   .committee-grid .member-card:nth-child(5) { grid-column: 2 / span 2; }
 }
 @media (max-width: 1000px) { .member-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 560px) { .member-grid { gap: 14px; } .member-details { padding: 14px 12px; } .member-details h3 { font-size: 0.9rem; } .member-role { font-size: 0.75rem; } .member-affiliation { font-size: 0.68rem; } }
-@media (max-width: 360px) { .member-grid { grid-template-columns: 1fr; } }
+@media (max-width: 560px) {
+  .member-grid,
+  .member-grid.leadership-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 300px;
+    margin-inline: auto;
+    gap: 16px;
+  }
+
+  .member-details { padding: 12px 14px; min-height: 142px; }
+  .member-affiliation { min-height: 0; }
+}
 
 /* Team-only crop corrections; keep the About page portraits unchanged. */
 .team-page .member-photo-anirudh { --team-position: 50% 48%; }
@@ -65,3 +75,46 @@
 .team-page .member-photo-mridhul { --team-scale: 1.55; --team-y: -2%; }
 .team-page .member-photo-krithika { --team-position: center top; }
 .team-page .member-photo-kavya { --team-scale: 1.4; --team-y: -5%; }
+
+@media (max-width: 560px) {
+  .team-page .member-photo-sreevanth {
+    --team-scale: 1.1;
+    --team-y: 5%;
+  }
+
+  .team-page .member-photo-bhavik,
+  .team-page .member-photo-rakshith,
+  .team-page .member-photo-krithika {
+    --team-scale: 1.06;
+    --team-y: 3%;
+  }
+
+  .team-page .member-portrait:has(.member-photo-sreevanth) {
+    background: linear-gradient(90deg, #e3e5ea, #f5f6f8);
+  }
+
+  .team-page .member-portrait:has(.member-photo-bhavik) {
+    --portrait-edge: url('/images/team/bhavik.png');
+  }
+
+  .team-page .member-portrait:has(.member-photo-rakshith) {
+    --portrait-edge: url('/images/team/rakshith.jpg');
+  }
+
+  .team-page .member-portrait:has(.member-photo-krithika) {
+    --portrait-edge: url('/images/team/krithika.png');
+  }
+
+  .team-page .member-portrait:has(:is(.member-photo-bhavik, .member-photo-rakshith, .member-photo-krithika))::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: var(--portrait-edge, none);
+    background-size: cover;
+    background-position: center top;
+    filter: blur(8px);
+    transform: scale(1.15);
+  }
+
+  .team-page .mobile-initials { white-space: nowrap; }
+}
